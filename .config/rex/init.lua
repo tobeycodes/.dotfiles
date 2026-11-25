@@ -35,17 +35,42 @@ for key, direction in pairs({ h = "left", j = "down", k = "up", l = "right" }) d
 end
 rex.bind("resize/enter", "client.mode.exit")
 
+local last_session_id
+
+local function select_workspace(ctx, target)
+    if ctx.session_id and target and target.session_id ~= ctx.session_id then
+        rex.client.queue("session.select", { session_id = target.session_id })
+        last_session_id = ctx.session_id
+    end
+end
+
+for key, offset in pairs({ n = 1, p = -1, l = 0 }) do
+    local action = "switch_workspace_" .. key
+    rex.action{
+        name = action,
+        title = ({ n = "Next session", p = "Previous session", l = "Last session" })[key],
+        run = function(ctx)
+            local sessions = assert(rex.call("session.list", {})).sessions
+            for index, session in ipairs(sessions) do
+                if offset == 0 and session.session_id == last_session_id then
+                    return select_workspace(ctx, session)
+                elseif offset ~= 0 and session.session_id == ctx.session_id then
+                    return select_workspace(ctx, sessions[(index - 1 + offset) % #sessions + 1])
+                end
+            end
+        end,
+    }
+    rex.bind("ctrl+b>w>" .. key, action)
+end
+
 for index = 1, 9 do
     local action = "select_session_" .. index
     rex.action{
         name = action,
         title = "Select session " .. index,
-        run = function()
+        run = function(ctx)
             local list = assert(rex.call("session.list", {}))
-            local session = list.sessions[index]
-            if session then
-                rex.client.queue("session.select", { session_id = session.session_id })
-            end
+            select_workspace(ctx, list.sessions[index])
         end,
     }
     rex.bind("ctrl+b>w>" .. index, action)
