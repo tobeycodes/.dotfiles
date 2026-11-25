@@ -107,6 +107,12 @@
 - Use Linear only when issue/project context or updates are explicitly needed
 - Use PostHog only when product analytics context is explicitly needed
 - Use incident.io only when incident/status context is explicitly needed
+- Use AgentMail for agent inboxes, email threads, messages, drafts, and replies
+- Use Cloudflare for account resources such as DNS records, Workers, and R2 buckets
+- Use Open Computer Use to inspect and interact with native desktop apps via screenshots, clicks, and typing
+- Use Resend for application email delivery, domains, and webhooks
+- Use Slack to search messages and read threads for team context
+- Use Temporal to inspect workflow runs and execution history
 
 ## Scope Control
 
