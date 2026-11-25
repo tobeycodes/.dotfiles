@@ -1,18 +1,19 @@
 {
   "dependencies": {
-    "@colbymchenry/codegraph": "^1.6.4",
-    "@earendil-works/pi-coding-agent": "^1.6.1",
+    "@colbymchenry/codegraph": "^1.6.5",
+    "@earendil-works/pi-coding-agent": "^1.7.0",
     "@kitlangton/ghui": "^0.9.1",
     "@kitlangton/skulk": "^0.1.0",
-    "agent-browser": "^0.44.0",
+    "agent-browser": "^0.45.0",
     "agentmail-cli": "^1.10.2",
     "eas-cli": "^27.11.0",
+    "git-twig": "^0.6.0",
     "hunkdiff": "^0.25.0",
     "open-computer-use": "^1.1.6",
     "openlogs": "^0.0.4",
     "portless": "^0.18.1",
-    "skills": "^1.9.0",
-    "vercel": "^66.6.0"
+    "skills": "^1.9.1",
+    "vercel": "^68.0.0"
   },
   "trustedDependencies": [
     "@opencode/cli",
