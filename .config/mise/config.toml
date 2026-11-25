@@ -10,6 +10,7 @@ rust = "latest"
 
 [settings]
 lockfile = true
+trusted_config_paths = ["~/.gitbutler-worktrees"]
 
 [settings.github]
 credential_command = 'gh auth token --hostname "$MISE_CREDENTIAL_HOST"'
