@@ -94,12 +94,16 @@ cask "nikitabobko/tap/aerospace"
 cask "camo-studio"
 # Screen recording software
 cask "cap"
+# OpenAI's official ChatGPT desktop app
+cask "chatgpt"
 # Anthropic's official Claude AI desktop app
 cask "claude"
 # Terminal-based AI coding assistant
 cask "claude-code"
 # OpenAI's coding agent that runs in your terminal
 cask "codex"
+# Command-line agent for Cursor
+cask "cursor-cli"
 # Collaborative team software
 cask "figma"
 # Web browser
@@ -113,6 +117,8 @@ cask "gitbutler"
 cask "google-chrome"
 # AI-powered notepad for meetings
 cask "granola"
+# AI teammates that work across your apps and tools
+cask "grok-bot"
 # Local voice dictation
 cask "anomalyco/tap/hex", trusted: true
 # App to manage software development and track bugs
@@ -141,6 +147,8 @@ cask "spotify"
 cask "tablepro"
 # Mesh VPN based on WireGuard
 cask "tailscale-app"
+# Terminal-based web browser
+cask "terminal-browser"
 # Web browser
 cask "thebrowsercompany-dia"
 # Application launcher and productivity tool
@@ -160,4 +168,3 @@ go "cmd/go"
 go "cmd/gofmt"
 cargo "avm", source: "https://github.com/solana-foundation/anchor"
 uv "posting"
-npm "corepack"
