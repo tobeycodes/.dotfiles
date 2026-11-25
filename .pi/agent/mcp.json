@@ -52,6 +52,7 @@
       "url": "https://mcp.resend.com/mcp"
     },
     "slack": {
+      "enabled": false,
       "oauth": {
         "callbackPort": 19876,
         "clientId": "{SLACK_MCP_CLIENT_ID}",
