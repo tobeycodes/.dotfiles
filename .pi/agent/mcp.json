@@ -1,0 +1,78 @@
+{
+  "mcpServers": {
+    "agentmail": {
+      "enabled": false,
+      "headers": {
+        "x-api-key": "${AGENTMAIL_API_KEY}"
+      },
+      "url": "https://mcp.agentmail.to/mcp"
+    },
+    "cloudflare": {
+      "enabled": false,
+      "url": "https://mcp.cloudflare.com/mcp"
+    },
+    "codegraph": {
+      "args": [
+        "serve",
+        "--mcp"
+      ],
+      "command": "codegraph"
+    },
+    "context7": {
+      "url": "https://mcp.context7.com/mcp"
+    },
+    "figma": {
+      "enabled": false,
+      "url": "https://mcp.figma.com/mcp"
+    },
+    "grep_app": {
+      "url": "https://mcp.grep.app"
+    },
+    "incident": {
+      "enabled": false,
+      "url": "https://mcp.incident.io/mcp"
+    },
+    "linear": {
+      "enabled": false,
+      "url": "https://mcp.linear.app/mcp"
+    },
+    "open-computer-use": {
+      "args": [
+        "mcp"
+      ],
+      "command": "open-computer-use",
+      "enabled": false
+    },
+    "posthog": {
+      "enabled": false,
+      "url": "https://mcp.posthog.com/mcp"
+    },
+    "resend": {
+      "enabled": false,
+      "url": "https://mcp.resend.com/mcp"
+    },
+    "slack": {
+      "oauth": {
+        "callbackPort": 19876,
+        "clientId": "{SLACK_MCP_CLIENT_ID}",
+        "clientSecret": "${SLACK_MCP_CLIENT_SECRET}"
+      },
+      "url": "https://mcp.slack.com/mcp"
+    },
+    "tablepro": {
+      "command": "/Applications/TablePro.app/Contents/MacOS/tablepro-mcp",
+      "enabled": false
+    },
+    "temporal": {
+      "args": [
+        "temporal-mcp-server",
+        "--host",
+        "localhost:7233",
+        "--namespace",
+        "default"
+      ],
+      "command": "/opt/homebrew/bin/uvx",
+      "enabled": false
+    }
+  }
+}

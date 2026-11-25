@@ -1,13 +1,16 @@
 {
-  "defaultModel": "glm-5.3",
-  "defaultProvider": "opencode-go",
-  "defaultThinkingLevel": "high",
-  "lastChangelogVersion": "1.6.1",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0"
+  },
+  "lastChangelogVersion": "1.7.0",
   "packages": [
     {
       "skills": [],
       "source": "npm:@plannotator/pi-extension"
-    }
+    },
+    "git:github.com/dmmulroy/pi-claude-cli",
+    "npm:pi-web-access",
+    "npm:pi-toggle-skills"
   ],
   "theme": "tokyonight"
 }
