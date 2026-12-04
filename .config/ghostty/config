@@ -1,5 +1,6 @@
 adjust-cell-height=3
 adjust-cell-width=0
+confirm-close-surface=false
 font-family="JetBrainsMono NFM Regular"
 font-size=15
 cursor-style-blink=true
