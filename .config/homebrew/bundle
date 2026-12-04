@@ -5,6 +5,8 @@ tap "darrenburns/homebrew"
 tap "felixkratz/formulae", "https://github.com/FelixKratz/homebrew-formulae", trusted: true
 tap "kitlangton/tap"
 tap "nikitabobko/tap", trusted: true
+tap "ovh/tap"
+tap "saffsanity/sill"
 tap "teamookla/speedtest", trusted: true
 tap "txtx/taps", trusted: true
 tap "withgraphite/tap", trusted: true
@@ -70,6 +72,8 @@ brew "glab"
 brew "harper"
 # Agent multiplexer that lives in your terminal
 brew "herdr"
+# Git-compatible distributed version control system
+brew "jj"
 # Handy way to save and run project-specific commands
 brew "just"
 # Lazier way to manage everything docker
@@ -116,6 +120,8 @@ brew "starship"
 brew "stow"
 # Version control system designed to be a better CVS
 brew "subversion"
+# Terminal multiplexer
+brew "tmux"
 # CLI tool that moves files or folder to the trash
 brew "trash"
 # Parser generator tool
@@ -178,6 +184,7 @@ cask "discord"
 cask "figma"
 # Web browser
 cask "firefox"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
@@ -189,6 +196,8 @@ cask "google-chrome"
 cask "granola"
 # Grammar checker for developers
 cask "harper-desktop"
+# Desktop app for terminals and coding agents
+cask "herdr-app"
 # Local voice dictation
 cask "anomalyco/tap/hex", trusted: true
 # Open-source keystroke visualiser
@@ -213,6 +222,8 @@ cask "ollama-app"
 cask "opencode-desktop"
 # Replacement for Docker Desktop
 cask "orbstack"
+# OVHcloud CLI - Command line interface for OVHcloud.
+cask "ovh/tap/ovhcloud-cli", trusted: true
 # The modern API client that lives in your terminal.
 cask "darrenburns/homebrew/posting@beta", trusted: true
 # Bridges Proton Mail to email clients supporting IMAP and SMTP protocols
@@ -221,10 +232,10 @@ cask "proton-mail-bridge"
 cask "protonvpn"
 # Free Dj app to prepare and manage your music files
 cask "rekordbox"
-# Record your screen, voice and drawings into compact bundles for coding agents
-cask "kitlangton/tap/scrawl", trusted: true
 # Instant messaging application focusing on security
 cask "signal"
+# Streams windows to an iPhone or iPad with touch, Pencil and keyboard control
+cask "saffsanity/sill/sill", trusted: true
 # Team communication and collaboration software
 cask "slack"
 # Music streaming service

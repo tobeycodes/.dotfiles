@@ -2,7 +2,8 @@
   "trustedcasks": [
     "anomalyco/tap/hex",
     "darrenburns/homebrew/posting@beta",
-    "kitlangton/tap/scrawl"
+    "ovh/tap/ovhcloud-cli",
+    "saffsanity/sill/sill"
   ],
   "trustedformulae": [
     "anomalyco/tap/opencode",
